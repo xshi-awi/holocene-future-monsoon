@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.nc
+*.npz
+*.npy
+*.csv
+*.png
+*.pdf
+*.svg
+*.xlsx
+*.log
+slurm-*.out
+data/
+paper/
